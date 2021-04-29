@@ -2,7 +2,7 @@ Note: these instances are from community. Use at own risk.
 
 If you want to be listed here, send a message at ViaVersion Discord.
 
-You can use the https://viaversion.github.io/VIAaaS/ page and copy the Websocket address.
+You can use the https://viaversion.github.io/VIAaaS/ page and copy the Websocket address setting.
 
 | Minecraft address | HTTPS address | Maintainer | Notes |
 | --- | --- | --- | --- |
