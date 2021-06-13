@@ -6,5 +6,5 @@ You can use the https://viaversion.github.io/VIAaaS/ page and copy the Websocket
 
 | Hosted in | Maintainer | Minecraft address | HTTPS address | Contact | Notes |
 | --- | --- | --- | --- | --- | --- |
-| US | [@creeper123123321](https://github.com/creeper123123321) | [viaaas.duckdns.org](https://namemc.com/server/viaaas.duckdns.org) and [more](https://re.yt.nom.br/#viaaas) | https://via.re.yt.nom.br/viaaas/ | https://viaversion.com/discord | Test server. Uses TOR for backend connections. |
+| US | [@creeper123123321](https://github.com/creeper123123321) | [viaaas.duckdns.org](https://namemc.com/server/viaaas.duckdns.org) and [more](https://re.yt.nom.br/#viaaas) | https://via.re.yt.nom.br/viaaas/ | https://viaversion.com/discord | Test server. May use TOR |
 | TH | [@Noxturnix](https://github.com/Noxturnix) | [viaaas.noxt.cf:25566](https://namemc.com/server/viaaas.noxt.cf:25566) | https://viaaas.noxt.cf/ | https://github.com/Noxturnix |  |
