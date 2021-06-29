@@ -1,1 +1,1 @@
-Welcome to the VIAaaS wiki!
+You can also get help at https://discord.gg/viaversion
