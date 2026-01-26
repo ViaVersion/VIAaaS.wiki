@@ -1,4 +1,4 @@
-Note: these instances are from community. Use at own risk. Your actions may be logged by the servers.
+Note: these instances are from community. Use at own risk.
 
 If you want to be listed here, send a message at ViaVersion Discord.
 
